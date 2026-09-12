@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aniket Kumar | Full-Stack Software Engineer — Portfolio</title>
+    <meta name="description" content="Aniket Kumar — Full-Stack Engineer with expertise in React, Node.js, Java, and Cloud. Building modern web applications from scratch.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">AK<span>.</span></a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="gradient-blob blob-1"></div>
+            <div class="gradient-blob blob-2"></div>
+            <div class="gradient-blob blob-3"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-left">
+                <p class="hero-greeting">👋 Hello, I'm</p>
+                <h1 class="hero-name">Aniket Kumar</h1>
+                <h2 class="hero-title">
+                    <span class="typewriter" id="typewriter"></span>
+                    <span class="cursor">|</span>
+                </h2>
+                <div class="hero-badges" style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px;">
+                    <span style="display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;background:rgba(16,185,129,0.1);color:#10b981;font-size:12px;font-weight:600;border:1px solid rgba(16,185,129,0.2);">
+                        <span style="width:8px;height:8px;border-radius:50%;background:#10b981;box-shadow:0 0 0 0 rgba(16,185,129,0.7);animation:pulse-ring 1.5s cubic-bezier(0.24,0,0.38,1) infinite;"></span>
+                        Open to Opportunities
+                    </span>
+                    <span style="display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;background:rgba(99,102,241,0.1);color:#6366f1;font-size:12px;font-weight:600;border:1px solid rgba(99,102,241,0.2);">
+                        ⚡ 23 Public Repos on GitHub
+                    </span>
+                    <span style="display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;background:rgba(245,158,11,0.1);color:#f59e0b;font-size:12px;font-weight:600;border:1px solid rgba(245,158,11,0.2);">
+                        🎓 CGPA 7.85 / 10
+                    </span>
+                </div>
+                <p class="hero-location">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                    Bhopal, Madhya Pradesh · India
+                </p>
+                <p class="hero-desc">Full-Stack Software Engineer with hands-on experience building end-to-end web applications, RESTful APIs, and optimized database solutions. Passionate about clean code, scalable architecture, and continuously learning new technologies.</p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">
+                        View My Work
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+                <div class="hero-socials">
+                    <a href="mailto:kumaraniket188@gmail.com" class="social-icon" title="Email">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                    </a>
+                    <a href="tel:+917869669369" class="social-icon" title="Phone">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/aniket-kumar-82a439301/" target="_blank" rel="noopener noreferrer" class="social-icon" title="LinkedIn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                    </a>
+                    <a href="https://github.com/Hailstorm07" target="_blank" rel="noopener noreferrer" class="social-icon" title="GitHub">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="avatar-wrapper">
+                    <div class="avatar-ring"></div>
+                    <div class="avatar">
+                        <svg viewBox="0 0 200 200" width="200" height="200">
+                            <defs>
+                                <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#8b5cf6;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <circle cx="100" cy="100" r="95" fill="url(#avatarGrad)"/>
+                            <text x="100" y="115" text-anchor="middle" font-family="Inter, sans-serif" font-size="72" font-weight="700" fill="#fff">AK</text>
+                        </svg>
+                    </div>
+                </div>
+                <div class="floating-card card-1">
+                    <div class="card-icon java">J</div>
+                    <div>
+                        <p class="card-label">Backend</p>
+                        <p class="card-value">Java • Python • C++</p>
+                    </div>
+                </div>
+                <div class="floating-card card-2">
+                    <div class="card-icon react">⚛</div>
+                    <div>
+                        <p class="card-label">Frontend</p>
+                        <p class="card-value">React • Node.js</p>
+                    </div>
+                </div>
+                <div class="floating-card card-3">
+                    <div class="card-icon db">𝌆</div>
+                    <div>
+                        <p class="card-label">Database</p>
+                        <p class="card-value">MySQL • Supabase</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#about">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-badge">01 / About Me</span>
+                <h2 class="section-title">Building Practical Software End-to-End</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-content reveal">
+                    <p class="about-text">
+                        I'm a detail-oriented <strong>Full-Stack Software Engineer</strong> with a strong technical foundation in full-stack web development, data structures, and relational database systems. With hands-on experience across software internships and 20+ personal GitHub projects, I specialize in delivering responsive web applications, integrating low-latency RESTful APIs, and writing clean, readable code.
+                    </p>
+                    <p class="about-text">
+                        Proficient in modern languages including <strong>Java, Python, C++, JavaScript, PHP, and SQL</strong>. I enjoy tackling problems across the stack — from designing normalized relational schemas to building polished React user interfaces — and I'm constantly expanding my toolkit with each new project.
+                    </p>
+                    <p class="about-text">
+                        Most recently I've been working with <strong>React, Node.js, and Supabase/AWS</strong> on full-stack side projects, focusing on proper authentication, validation, and deployable code.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>23</h3>
+                            <p>GitHub Repos</p>
+                        </div>
+                        <div class="stat">
+                            <h3>3</h3>
+                            <p>Internships / Roles</p>
+                        </div>
+                        <div class="stat">
+                            <h3>15+</h3>
+                            <p>Technologies</p>
+                        </div>
+                        <div class="stat">
+                            <h3>7.85</h3>
+                            <p>CGPA</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-highlights reveal">
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                        </div>
+                        <h4>Full-Stack Development</h4>
+                        <p>Comfortable across the full stack — from database design and API layers to React UIs with proper state management.</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+                        </div>
+                        <h4>Database Design</h4>
+                        <p>Practical experience normalizing schemas, writing optimized SQL queries, and working with MySQL, PostgreSQL, and Supabase.</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                        </div>
+                        <h4>API & Security Basics</h4>
+                        <p>Designed REST APIs with proper validation, sanitization, and learned Row-Level Security patterns on Supabase for user-level data isolation.</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon" style="background:rgba(245,158,11,0.12);color:var(--accent-orange);">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                        </div>
+                        <h4>Always Learning</h4>
+                        <p>Comfortable picking up new frameworks quickly — from DevOps shell scripts to React projects and Java Swing UIs in my public repos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section skills">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-badge">02 / Technical Skills</span>
+                <h2 class="section-title">Technologies I've Built Projects With</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category reveal">
+                    <div class="skill-cat-header">
+                        <span class="skill-icon blue">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                        </span>
+                        <h3>Programming Languages</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">C#</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">TypeScript</span>
+                        <span class="skill-tag">PHP</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">Shell</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal">
+                    <div class="skill-cat-header">
+                        <span class="skill-icon purple">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                        </span>
+                        <h3>Frameworks & Libraries</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">React.js</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Express.js</span>
+                        <span class="skill-tag">RESTful APIs</span>
+                        <span class="skill-tag">Tailwind CSS</span>
+                        <span class="skill-tag">Bootstrap</span>
+                        <span class="skill-tag">Java Swing</span>
+                        <span class="skill-tag">HTML5 / CSS3</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal">
+                    <div class="skill-cat-header">
+                        <span class="skill-icon green">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+                        </span>
+                        <h3>Databases & Cloud</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">PostgreSQL</span>
+                        <span class="skill-tag">Supabase</span>
+                        <span class="skill-tag">AWS Basics</span>
+                        <span class="skill-tag">Schema Design</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal">
+                    <div class="skill-cat-header">
+                        <span class="skill-icon orange">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+                        </span>
+                        <h3>Tools & Practices</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git / GitHub</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">Linux / Bash</span>
+                        <span class="skill-tag">Agile / Scrum</span>
+                        <span class="skill-tag">GitHub Actions</span>
+                        <span class="skill-tag">JIRA</span>
+                        <span class="skill-tag">Unit Testing</span>
+                        <span class="skill-tag">Code Reviews</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="section experience">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-badge">03 / Experience</span>
+                <h2 class="section-title">Internships & Work Experience</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3 class="timeline-role">Digital Systems & Technical Associate</h3>
+                            <span class="timeline-date">March 2026 – Present</span>
+                        </div>
+                        <h4 class="timeline-company">District Handloom Office</h4>
+                        <p class="timeline-location">Bhopal, Madhya Pradesh</p>
+                        <ul class="timeline-points">
+                            <li>Workflow Management: Assisted with digitizing district office records and supervised daily office operations, transitioning legacy manual record-keeping to organized digital portals with data integrity checks.</li>
+                            <li>Technical Support: Coordinated digital communication between internal departments, resolved day-to-day system access issues for office staff, and prepared summary reports for administrative review.</li>
+                            <li>End-User Support: Trained office employees on the new digital systems and helped standardize templates for data entry.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3 class="timeline-role">Technical Operations & Records Intern</h3>
+                            <span class="timeline-date">December 2025</span>
+                        </div>
+                        <h4 class="timeline-company">TOPRANKERS · EdTech Platform</h4>
+                        <p class="timeline-location">Bhopal, Madhya Pradesh</p>
+                        <ul class="timeline-points">
+                            <li>Data Entry & Records: Handled candidate record entries into the internal database with daily reconciliation to avoid data mismatches.</li>
+                            <li>Process Coordination: Worked alongside the operations team to track candidate onboarding status and remove bottlenecks in the review pipeline.</li>
+                            <li>Reporting: Compiled daily and weekly status reports on pending records for the operations lead.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3 class="timeline-role">Full Stack Web Development Intern</h3>
+                            <span class="timeline-date">June 2024 – August 2024</span>
+                        </div>
+                        <h4 class="timeline-company">HUDE LABS IT SOLUTIONS PVT. LTD.</h4>
+                        <p class="timeline-location">Bhopal, Madhya Pradesh</p>
+                        <ul class="timeline-points">
+                            <li>Feature Development: Built modular, reusable frontend and backend components as part of a team, ensuring responsiveness across devices and modern browsers.</li>
+                            <li>API Integration: Wrote and consumed RESTful API endpoints for client-server data synchronization; tested endpoints with Postman.</li>
+                            <li>Agile Collaboration: Participated in sprint planning, daily standups, retrospectives, and teammate code reviews following best practices; received positive performance feedback at the end of the internship.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section projects">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-badge">04 / Projects</span>
+                <h2 class="section-title">Selected Projects From My GitHub</h2>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <div class="project-icon purple-bg">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                        </div>
+                        <a href="https://github.com/Hailstorm07/playto" target="_blank" rel="noopener noreferrer" class="project-link" title="View on GitHub">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        </a>
+                    </div>
+                    <h3 class="project-title">PlayTo — Community & Live-Service Feed Platform</h3>
+                    <p class="project-desc">Full-stack community platform built with React, Node.js, and Express. Supports user authentication, posts, comments, and real-time interactions with a clean responsive UI.</p>
+                    <ul class="project-points">
+                        <li>Designed a modular React component structure with proper state management and reusable UI pieces.</li>
+                        <li>Built REST API endpoints for posts, comments, and users with validation.</li>
+                        <li>Also maintains a sibling Python backend repo for alternative services.</li>
+                    </ul>
+                    <div class="project-tags">
+                        <span class="project-tag">React.js</span>
+                        <span class="project-tag">Node.js</span>
+                        <span class="project-tag">Express.js</span>
+                        <span class="project-tag">JavaScript</span>
+                    </div>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <div class="project-icon green-bg">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                        </div>
+                        <a href="https://github.com/Hailstorm07/khareedbecho" target="_blank" rel="noopener noreferrer" class="project-link" title="View on GitHub">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        </a>
+                    </div>
+                    <h3 class="project-title">KhareedBecho — PHP E-Commerce Marketplace</h3>
+                    <p class="project-desc">A full-stack marketplace in PHP and MySQL with user registration, login sessions, product listings by category, and a searchable product catalog. ⭐ Earned 1 GitHub star from another developer.</p>
+                    <ul class="project-points">
+                        <li>Designed the relational MySQL schema with users, products, categories, and orders tables.</li>
+                        <li>Implemented secure login sessions and form validation on the server side.</li>
+                        <li>Built category filtering and search functionality on the product listing pages.</li>
+                    </ul>
+                    <div class="project-tags">
+                        <span class="project-tag">PHP</span>
+                        <span class="project-tag">MySQL</span>
+                        <span class="project-tag">JavaScript</span>
+                        <span class="project-tag">E-Commerce</span>
+                    </div>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <div class="project-icon blue-bg">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                        </div>
+                        <a href="https://github.com/Hailstorm07/EcoGoals" target="_blank" rel="noopener noreferrer" class="project-link" title="View on GitHub">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        </a>
+                    </div>
+                    <h3 class="project-title">EcoGoals — Sustainability Tracker</h3>
+                    <p class="project-desc">Cloud-native sustainability tracking app built with TypeScript, React, and Supabase/AWS. Users log eco-friendly milestones on dashboards with per-user data isolation.</p>
+                    <ul class="project-points">
+                        <li>Implemented Row-Level Security (RLS) policies in Supabase so users only see their own data.</li>
+                        <li>Built interactive dashboard components to visualize progress data.</li>
+                        <li>Hosted on cloud infrastructure with secure authentication.</li>
+                    </ul>
+                    <div class="project-tags">
+                        <span class="project-tag">React.js</span>
+                        <span class="project-tag">TypeScript</span>
+                        <span class="project-tag">Supabase</span>
+                        <span class="project-tag">AWS</span>
+                    </div>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <div class="project-icon" style="background:linear-gradient(135deg,#ec4899,#f43f5e);">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                        </div>
+                        <a href="https://github.com/Hailstorm07/News-Narrator" target="_blank" rel="noopener noreferrer" class="project-link" title="View on GitHub">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        </a>
+                    </div>
+                    <h3 class="project-title">News-Narrator — AI Article Summarizer</h3>
+                    <p class="project-desc">An AI-powered TypeScript tool that takes a news article URL or text and reads aloud a clean summary. Combines text summarization with text-to-speech output.</p>
+                    <ul class="project-points">
+                        <li>Integrated AI pipeline for article summarization from raw content.</li>
+                        <li>Added text-to-speech narration so the summary can be listened to hands-free.</li>
+                        <li>Clean TypeScript codebase with typed interfaces end-to-end.</li>
+                    </ul>
+                    <div class="project-tags">
+                        <span class="project-tag">TypeScript</span>
+                        <span class="project-tag">AI</span>
+                        <span class="project-tag">TTS</span>
+                        <span class="project-tag">NLP</span>
+                    </div>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <div class="project-icon" style="background:linear-gradient(135deg,#f59e0b,#ef4444);">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+                        </div>
+                        <a href="https://github.com/Hailstorm07/resume-matcher" target="_blank" rel="noopener noreferrer" class="project-link" title="View on GitHub">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        </a>
+                    </div>
+                    <h3 class="project-title">Resume-Matcher — ATS-Style Scoring App</h3>
+                    <p class="project-desc">JavaScript tool that compares a resume against a job description and produces a compatibility score with keyword matching — helpful for pre-screening applications.</p>
+                    <ul class="project-points">
+                        <li>Implemented keyword extraction and overlap-based scoring logic.</li>
+                        <li>Provides readable results that highlight strengths and gaps of the resume.</li>
+                        <li>Built a second iteration (resume-matcher2 repo) refining the algorithm.</li>
+                    </ul>
+                    <div class="project-tags">
+                        <span class="project-tag">JavaScript</span>
+                        <span class="project-tag">Text Analysis</span>
+                        <span class="project-tag">Utility Tool</span>
+                    </div>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <div class="project-icon java" style="width:56px;height:56px;">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                        </div>
+                        <a href="https://github.com/Hailstorm07/carrental" target="_blank" rel="noopener noreferrer" class="project-link" title="View on GitHub">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        </a>
+                    </div>
+                    <h3 class="project-title">Car Rental System — Java Console App</h3>
+                    <p class="project-desc">A text-based Java application that simulates a car rental service with vehicle inventory, customer records, rental booking, and return logic.</p>
+                    <ul class="project-points">
+                        <li>Written in pure Java with OOP classes for cars, customers, and rentals.</li>
+                        <li>Handles rental date logic and pricing calculations.</li>
+                        <li>Paired with tictactoe and weatherapp repos showing broader Java fundamentals.</li>
+                    </ul>
+                    <div class="project-tags">
+                        <span class="project-tag">Java</span>
+                        <span class="project-tag">OOP</span>
+                        <span class="project-tag">Console</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section education">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-badge">05 / Education</span>
+                <h2 class="section-title">Academic Background</h2>
+            </div>
+            <div class="edu-card reveal">
+                <div class="edu-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+                </div>
+                <div class="edu-content">
+                    <h3 class="edu-degree">Bachelor in Vocational Education</h3>
+                    <h4 class="edu-specialization">Software Development</h4>
+                    <p class="edu-university">Indira Gandhi National Tribal University</p>
+                    <div class="edu-meta">
+                        <span class="edu-meta-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                            2022 – 2025
+                        </span>
+                        <span class="edu-meta-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                            CGPA: 7.85 / 10
+                        </span>
+                    </div>
+                    <div class="edu-coursework">
+                        <h5>Core Coursework</h5>
+                        <div class="coursework-tags">
+                            <span>Data Structures & Algorithms</span>
+                            <span>Object-Oriented Programming</span>
+                            <span>Database Management Systems (DBMS)</span>
+                            <span>Operating Systems</span>
+                            <span>Web Technologies</span>
+                            <span>Computer Networks</span>
+                            <span>Java / C++ Programming</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-badge">06 / Contact</span>
+                <h2 class="section-title">Let's Connect</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info reveal">
+                    <p class="contact-lead">Feel free to reach out for project collaborations, job opportunities, or just to say hi. I try to respond to genuine messages within a day or two.</p>
+                    <div class="contact-items">
+                        <a href="mailto:kumaraniket188@gmail.com" class="contact-item">
+                            <div class="ci-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            </div>
+                            <div>
+                                <p class="ci-label">Email</p>
+                                <p class="ci-value">kumaraniket188@gmail.com</p>
+                            </div>
+                        </a>
+                        <a href="tel:+917869669369" class="contact-item">
+                            <div class="ci-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            </div>
+                            <div>
+                                <p class="ci-label">Phone / WhatsApp</p>
+                                <p class="ci-value">+91 7869669369</p>
+                            </div>
+                        </a>
+                        <div class="contact-item">
+                            <div class="ci-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            </div>
+                            <div>
+                                <p class="ci-label">Location</p>
+                                <p class="ci-value">Bhopal, Madhya Pradesh · India</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-socials">
+                        <a href="https://www.linkedin.com/in/aniket-kumar-82a439301/" target="_blank" rel="noopener noreferrer" class="cs-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                            linkedin.com/in/aniket-kumar-82a439301
+                        </a>
+                        <a href="https://github.com/Hailstorm07" target="_blank" rel="noopener noreferrer" class="cs-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                            github.com/Hailstorm07
+                        </a>
+                        <a href="#home" class="cs-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+                            Live Portfolio ↗
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form-wrap reveal">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="Project Inquiry / Hello">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            Send Message
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <a href="#home" class="nav-logo">AK<span>.</span></a>
+                <p>Building clean, practical software — one commit at a time.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-copy">
+                <p>&copy; 2026 Aniket Kumar. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+    </button>
+
+    <style>
+        @keyframes pulse-ring {
+            0%   { box-shadow: 0 0 0 0   rgba(16, 185, 129, 0.7); }
+            70%  { box-shadow: 0 0 0 10px rgba(16, 185, 129, 0); }
+            100% { box-shadow: 0 0 0 0   rgba(16, 185, 129, 0); }
+        }
+    </style>
+
+    <script src="script.js"></script>
+</body>
+</html>
