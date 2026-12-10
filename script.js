@@ -150,7 +150,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const subject = formData.get('subject') || 'Portfolio Contact';
             const message = formData.get('message');
 
-            const mailtoLink = `mailto:kumaraniket188@gmail.com?subject=${encodeURIComponent(subject + ' - ' + name)}&body=${encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\nMessage:\n' + message)}`;
+            const mailtoLink = `mailto:kumaraniket1188@gmail.com?subject=${encodeURIComponent(subject + ' - ' + name)}&body=${encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\nMessage:\n' + message)}`;
             window.location.href = mailtoLink;
 
             const btn = contactForm.querySelector('button[type="submit"]');
