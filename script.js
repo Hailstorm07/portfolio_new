@@ -1,4 +1,5 @@
 document.addEventListener('DOMContentLoaded', () => {
+    document.body.classList.add('js-anim');
 
     // ============ TYPEWRITER EFFECT ============
     const typewriterEl = document.getElementById('typewriter');
@@ -6,7 +7,6 @@ document.addEventListener('DOMContentLoaded', () => {
         const roles = [
             'Full-Stack Software Engineer',
             'Full-Stack Web Developer',
-            'Software Development Aspirant',
             'Frontend & Backend Builder',
             'Open-Source Contributor'
         ];
@@ -138,61 +138,5 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // ============ CONTACT FORM HANDLING ============
-    const contactForm = document.getElementById('contactForm');
-    if (contactForm) {
-        contactForm.addEventListener('submit', (e) => {
-            e.preventDefault();
-
-            const formData = new FormData(contactForm);
-            const name = formData.get('name');
-            const email = formData.get('email');
-            const subject = formData.get('subject') || 'Portfolio Contact';
-            const message = formData.get('message');
-
-            const mailtoLink = `mailto:kumaraniket1188@gmail.com?subject=${encodeURIComponent(subject + ' - ' + name)}&body=${encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\nMessage:\n' + message)}`;
-            window.location.href = mailtoLink;
-
-            const btn = contactForm.querySelector('button[type="submit"]');
-            const originalHTML = btn.innerHTML;
-            btn.innerHTML = `
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                Opening Email Client...
-            `;
-            btn.style.background = 'linear-gradient(135deg, #10b981, #059669)';
-            setTimeout(() => {
-                contactForm.reset();
-                btn.innerHTML = originalHTML;
-                btn.style.background = '';
-            }, 3500);
-        });
-    }
-
-    // ============ PARALLAX FLOATING CARDS ============
-    const floatingCards = document.querySelectorAll('.floating-card');
-    const heroSection = document.getElementById('home');
-
-    if (floatingCards.length && heroSection) {
-        heroSection.addEventListener('mousemove', (e) => {
-            const rect = heroSection.getBoundingClientRect();
-            const x = (e.clientX - rect.left) / rect.width - 0.5;
-            const y = (e.clientY - rect.top) / rect.height - 0.5;
-
-            floatingCards.forEach((card, index) => {
-                const factor = (index + 1) * 15;
-                const xMove = x * factor;
-                const yMove = y * factor;
-                card.style.transform = `translate(${xMove}px, ${yMove}px)`;
-                card.style.transition = 'transform 0.2s ease-out';
-            });
-        });
-
-        heroSection.addEventListener('mouseleave', () => {
-            floatingCards.forEach(card => {
-                card.style.transform = '';
-                card.style.transition = '';
-            });
-        });
-    }
 
 });
